@@ -12,6 +12,7 @@ My daily LeetCode practice and java solutions
 | [0136-single-number](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0136-single-number) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3886-sum-of-sortable-integers](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3886-sum-of-sortable-integers) |
 ## Bit Manipulation
@@ -40,6 +41,7 @@ My daily LeetCode practice and java solutions
 | ------- |
 | [0001-two-sum](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0013-roman-to-integer) |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## String
 |  |
 | ------- |
@@ -98,4 +100,12 @@ My daily LeetCode practice and java solutions
 |  |
 | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Segment Tree
+|  |
+| ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 <!---LeetCode Topics End-->
