@@ -13,6 +13,7 @@ My daily LeetCode practice and java solutions
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3886-sum-of-sortable-integers](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3886-sum-of-sortable-integers) |
@@ -37,6 +38,7 @@ My daily LeetCode practice and java solutions
 | [0326-power-of-three](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0342-power-of-four) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3886-sum-of-sortable-integers](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3886-sum-of-sortable-integers) |
 ## Recursion
