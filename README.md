@@ -14,6 +14,7 @@ My daily LeetCode practice and java solutions
 | [2089-find-target-indices-after-sorting-array](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3886-sum-of-sortable-integers](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3886-sum-of-sortable-integers) |
 ## Bit Manipulation
 |  |
@@ -56,6 +57,7 @@ My daily LeetCode practice and java solutions
 |  |
 | ------- |
 | [2089-find-target-indices-after-sorting-array](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3886-sum-of-sortable-integers](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3886-sum-of-sortable-integers) |
 ## Enumeration
 |  |
@@ -113,4 +115,5 @@ My daily LeetCode practice and java solutions
 |  |
 | ------- |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 <!---LeetCode Topics End-->
