@@ -20,6 +20,7 @@ My daily LeetCode practice and java solutions
 |  |
 | ------- |
 | [0136-single-number](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0342-power-of-four) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Linked List
@@ -32,6 +33,7 @@ My daily LeetCode practice and java solutions
 | [0002-add-two-numbers](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0066-plus-one) |
+| [0231-power-of-two](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0342-power-of-four) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -41,6 +43,7 @@ My daily LeetCode practice and java solutions
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0002-add-two-numbers) |
+| [0231-power-of-two](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0342-power-of-four) |
 ## Hash Table
