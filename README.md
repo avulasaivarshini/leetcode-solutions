@@ -7,6 +7,7 @@ My daily LeetCode practice and java solutions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0136-single-number](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0136-single-number) |
 ## Bit Manipulation
 |  |
@@ -34,4 +35,8 @@ My daily LeetCode practice and java solutions
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0013-roman-to-integer) |
+## Two Pointers
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 <!---LeetCode Topics End-->
