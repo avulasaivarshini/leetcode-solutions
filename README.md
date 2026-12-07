@@ -53,6 +53,7 @@ My daily LeetCode practice and java solutions
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0013-roman-to-integer) |
+| [1021-remove-outermost-parentheses](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Two Pointers
 |  |
@@ -121,4 +122,12 @@ My daily LeetCode practice and java solutions
 | ------- |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
+## Stack
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
