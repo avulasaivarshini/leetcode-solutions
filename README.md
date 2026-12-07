@@ -10,10 +10,12 @@ My daily LeetCode practice and java solutions
 | [0026-remove-duplicates-from-sorted-array](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0066-plus-one](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0136-single-number) |
+| [3644-maximum-k-to-sort-a-permutation](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0136-single-number](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0136-single-number) |
+| [3644-maximum-k-to-sort-a-permutation](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Linked List
 |  |
 | ------- |
