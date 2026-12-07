@@ -32,6 +32,7 @@ My daily LeetCode practice and java solutions
 | [0002-add-two-numbers](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0066-plus-one) |
+| [0326-power-of-three](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0342-power-of-four) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -40,6 +41,7 @@ My daily LeetCode practice and java solutions
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0002-add-two-numbers) |
+| [0326-power-of-three](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0342-power-of-four) |
 ## Hash Table
 |  |
