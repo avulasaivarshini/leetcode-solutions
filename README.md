@@ -57,6 +57,7 @@ My daily LeetCode practice and java solutions
 | ------- |
 | [0013-roman-to-integer](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0301-remove-invalid-parentheses](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0301-remove-invalid-parentheses) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Two Pointers
@@ -124,15 +125,18 @@ My daily LeetCode practice and java solutions
 ## Greedy
 |  |
 | ------- |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Stack
 |  |
 | ------- |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 ## Backtracking
 |  |
