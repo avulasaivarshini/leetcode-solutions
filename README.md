@@ -67,10 +67,12 @@ My daily LeetCode practice and java solutions
 | [1021-remove-outermost-parentheses](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [2301-match-substring-after-replacement](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [3983-subsequence-after-one-replacement](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
