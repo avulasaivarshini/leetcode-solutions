@@ -67,6 +67,7 @@ My daily LeetCode practice and java solutions
 | [0301-remove-invalid-parentheses](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2301-match-substring-after-replacement](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3983-subsequence-after-one-replacement](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
