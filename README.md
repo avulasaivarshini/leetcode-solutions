@@ -11,6 +11,7 @@ My daily LeetCode practice and java solutions
 | [0066-plus-one](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0136-single-number) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
@@ -99,6 +100,7 @@ My daily LeetCode practice and java solutions
 |  |
 | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Tree
 |  |
 | ------- |
@@ -176,4 +178,8 @@ My daily LeetCode practice and java solutions
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
