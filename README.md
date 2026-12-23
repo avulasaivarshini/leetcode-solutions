@@ -40,6 +40,7 @@ My daily LeetCode practice and java solutions
 | [0009-palindrome-number](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0326-power-of-three) |
@@ -99,6 +100,7 @@ My daily LeetCode practice and java solutions
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0069-sqrtx) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Divide and Conquer
 |  |
@@ -198,4 +200,8 @@ My daily LeetCode practice and java solutions
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
