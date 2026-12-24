@@ -43,6 +43,7 @@ My daily LeetCode practice and java solutions
 | [0069-sqrtx](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0342-power-of-four) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -204,4 +205,8 @@ My daily LeetCode practice and java solutions
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0069-sqrtx) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
