@@ -28,6 +28,7 @@ My daily LeetCode practice and java solutions
 | [0136-single-number](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0342-power-of-four) |
+| [0672-bulb-switcher-ii](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Linked List
 |  |
@@ -46,6 +47,7 @@ My daily LeetCode practice and java solutions
 | [0319-bulb-switcher](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0342-power-of-four) |
+| [0672-bulb-switcher-ii](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -177,6 +179,7 @@ My daily LeetCode practice and java solutions
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 ## Simulation
 |  |
 | ------- |
@@ -209,4 +212,8 @@ My daily LeetCode practice and java solutions
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0319-bulb-switcher) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
