@@ -53,6 +53,7 @@ My daily LeetCode practice and java solutions
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3886-sum-of-sortable-integers](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -82,6 +83,7 @@ My daily LeetCode practice and java solutions
 | [2301-match-substring-after-replacement](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Two Pointers
 |  |
@@ -184,6 +186,7 @@ My daily LeetCode practice and java solutions
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0258-add-digits) |
+| [3894-traffic-signal-color](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
