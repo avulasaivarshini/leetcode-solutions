@@ -16,6 +16,7 @@ My daily LeetCode practice and java solutions
 | [2256-minimum-average-difference](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -30,6 +31,7 @@ My daily LeetCode practice and java solutions
 | [0231-power-of-two](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0342-power-of-four) |
 | [0672-bulb-switcher-ii](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Linked List
 |  |
@@ -119,6 +121,7 @@ My daily LeetCode practice and java solutions
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Tree
 |  |
@@ -221,4 +224,16 @@ My daily LeetCode practice and java solutions
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/avulasaivarshini/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
